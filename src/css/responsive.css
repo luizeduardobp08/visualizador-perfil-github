@@ -11,9 +11,6 @@
     font-size: var(--font-xl);
   }
   
-  .repositories ul {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 
 /* Tablet portrait */
@@ -27,8 +24,8 @@
     max-width: 100%;
   }
   
-  .repositories ul { 
-    grid-template-columns: 1fr; 
+  .repositories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   
   .container .profile-data .info { 
@@ -68,6 +65,10 @@
   .container { 
     padding: var(--spacing-md); 
   }
+
+  .repositories {
+    grid-template-columns: 1fr;
+  }
   
   .container .profile-data .info img {
     width: 8rem;
@@ -87,12 +88,12 @@
     gap: var(--spacing-lg); 
   }
   
-  .repositories ul li a h4 {
-    font-size: var(--font-xs);
+  .repository-card h3 {
+    font-size: var(--font-md);
   }
   
-  .repositories ul li a i {
-    font-size: 0.65rem;
+  .repository-stats {
+    font-size: var(--font-xs);
   }
 }
 

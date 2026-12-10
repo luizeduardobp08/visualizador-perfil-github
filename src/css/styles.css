@@ -204,3 +204,68 @@ main {
   font-size: 2rem;
   font-weight: bold;
 }
+
+.profile-repositories {
+  width: 100%;
+  max-width: 64rem;
+  margin-top: var(--spacing-xl);
+}
+
+.profile-repositories h2 {
+  margin-bottom: var(--spacing-lg);
+  font-size: var(--font-xl);
+  color: var(--foreground);
+}
+
+.repositories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-md);
+  width: 100%;
+}
+
+.repositories > a {
+  display: block;
+  min-width: 0;
+  color: var(--foreground);
+}
+
+.repository-card {
+  min-height: 9.75rem;
+  height: 100%;
+  padding: var(--spacing-md);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.repository-card:hover {
+  border-color: var(--ring);
+  box-shadow: var(--shadow-md);
+}
+
+.repository-card h3 {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  color: var(--foreground);
+  overflow-wrap: anywhere;
+}
+
+.repository-stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  color: var(--muted-foreground);
+  font-size: var(--font-xs);
+  text-align: left;
+}
+
+.repository-stats span {
+  display: block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: #e7eaed;
+  text-align: left;
+}
